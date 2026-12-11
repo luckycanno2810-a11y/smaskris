@@ -1,0 +1,8 @@
+{
+  "name": "SISTEM INFORMASI AKADEMIK SMAS KRISTEN AMAHAI",
+  "description": "Sistem digital pengelolaan akademik, penilaian terpadu, capaian pembelajaran, deskripsi rapor otomatis, leger, peringkat, dan pelaporan SMAS Kristen Amahai.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
